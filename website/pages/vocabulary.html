@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>English Vocabulary | EnglishHub</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <a href="../index.html" class="logo">
+                English<span>Hub</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="lessons.html">Lessons</a></li>
+                <li><a href="grammar.html">Grammar</a></li>
+                <li><a href="vocabulary.html" class="active">Vocabulary</a></li>
+                <li><a href="quizzes.html">Quizzes</a></li>
+            </ul>
+
+            <a href="lessons.html" class="nav-button">
+                Start Learning
+            </a>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section class="page-intro">
+
+            <p class="section-label">EXPAND YOUR WORD POWER</p>
+
+            <h1>English Vocabulary</h1>
+
+            <p>
+                Discover new words, understand their meanings
+                and improve your everyday English.
+            </p>
+
+        </section>
+
+
+        <!-- VOCABULARY CATEGORIES -->
+
+        <section class="vocabulary-section">
+
+            <div class="section-heading">
+
+                <p class="section-label">LEARN BY CATEGORY</p>
+
+                <h2>Explore Vocabulary</h2>
+
+                <p>Choose a category to discover useful words.</p>
+
+            </div>
+
+
+            <div class="vocabulary-grid">
+
+                <article class="vocabulary-category">
+                    <div class="grammar-icon">💼</div>
+                    <h3>Business English</h3>
+                    <p>Professional communication and workplace vocabulary.</p>
+                </article>
+
+                <article class="vocabulary-category">
+                    <div class="grammar-icon">🎓</div>
+                    <h3>Academic English</h3>
+                    <p>Words commonly used in education and research.</p>
+                </article>
+
+                <article class="vocabulary-category">
+                    <div class="grammar-icon">🌍</div>
+                    <h3>Daily Life</h3>
+                    <p>Useful expressions for everyday conversations.</p>
+                </article>
+
+                <article class="vocabulary-category">
+                    <div class="grammar-icon">✈️</div>
+                    <h3>Travel English</h3>
+                    <p>Essential vocabulary for travelling abroad.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- FLASHCARD SECTION -->
+
+        <section class="flashcard-section" id="flashcards">
+
+            <div class="section-heading">
+
+                <p class="section-label">PRACTICE YOUR VOCABULARY</p>
+
+                <h2>Vocabulary Flashcards</h2>
+
+                <p>Click the button to reveal the meaning of each word.</p>
+
+            </div>
+
+
+            <div class="flashcard">
+
+                <p class="flashcard-counter">
+                    WORD <span id="word-number">1</span> OF 5
+                </p>
+
+                <h2 id="vocabulary-word">Ambitious</h2>
+
+                <p id="word-type">Adjective</p>
+
+                <div class="word-divider"></div>
+
+                <div id="word-definition" class="word-answer hidden">
+
+                    <h3>Meaning</h3>
+
+                    <p id="definition-text"></p>
+
+                    <h3>Example</h3>
+
+                    <p id="example-text"></p>
+
+                </div>
+
+                <button id="reveal-button" class="primary-button">
+                    Reveal Meaning
+                </button>
+
+                <button id="next-word-button" class="secondary-button hidden">
+                    Next Word →
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <p>
+            © <span class="current-year"></span> EnglishHub.
+            All rights reserved.
+        </p>
+
+        <p>Learn something new every day.</p>
+
+    </footer>
+
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>

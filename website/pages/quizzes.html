@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>English Quizzes | EnglishHub</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+   
+    <header>
+        <nav class="navbar">
+
+            <a href="../index.html" class="logo">
+                English<span>Hub</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="lessons.html">Lessons</a></li>
+                <li><a href="grammar.html">Grammar</a></li>
+                <li><a href="vocabulary.html" class="active">Vocabulary</a></li>
+                <li><a href="quizzes.html">Quizzes</a></li>
+            </ul>
+
+            <a href="lessons.html" class="nav-button">
+                Start Learning
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- PAGE INTRODUCTION -->
+    <section class="page-intro">
+
+        <div class="container">
+
+            <h1>Test Your English</h1>
+
+            <p>
+                Challenge yourself, test your knowledge,
+                and improve your English skills.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUIZ SECTION -->
+    <main class="quiz-section">
+
+        <div class="container">
+
+            <div class="quiz-container">
+
+                <!-- QUIZ HEADER -->
+                <div class="quiz-header">
+
+                    <h2>Grammar Quiz</h2>
+
+                    <p>Choose the correct answer for each question.</p>
+
+                    <div class="quiz-progress-info">
+
+                        <span id="question-counter">Question 1 of 5</span>
+
+                        <span id="score-counter">Score: 0</span>
+
+                    </div>
+
+                    <div class="progress-bar">
+
+                        <div id="progress-fill"></div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- QUESTION AREA -->
+                <div id="question-area">
+
+                    <h3 id="question-text">
+                        Loading question...
+                    </h3>
+
+                    <div id="answer-buttons" class="answer-buttons">
+
+                        <!-- JavaScript will add the answer buttons here -->
+
+                    </div>
+
+                    <p id="feedback-message" class="feedback-message"></p>
+
+                    <button id="next-question-button" class="quiz-button hidden">
+                        Next Question
+                    </button>
+
+                </div>
+
+
+                <!-- RESULT AREA -->
+                <div id="result-area" class="result-area hidden">
+
+                    <h2>Quiz Completed!</h2>
+
+                    <p id="final-score"></p>
+
+                    <p id="result-message"></p>
+
+                    <button id="restart-button" class="quiz-button">
+                        Try Again
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+
+        <div class="container">
+
+            <p>
+                &copy; <span class="current-year"></span> EnglishHub.
+                All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>

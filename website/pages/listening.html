@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Listening Practice | EnglishHub</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header">
+
+        <div class="container header-content">
+
+            <a href="../index.html" class="logo">EnglishHub</a>
+
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="lessons.html">Lessons</a>
+                <a href="grammar.html">Grammar</a>
+                <a href="vocabulary.html">Vocabulary</a>
+                <a href="quizzes.html">Quizzes</a>
+                <a href="listening.html" class="active">Listening</a>
+                <a href="dashboard.html">Dashboard</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- PAGE INTRODUCTION -->
+    <section class="page-intro">
+
+        <div class="container">
+
+            <h1>Improve Your Listening</h1>
+
+            <p>
+                Listen carefully, understand conversations,
+                and improve your English comprehension.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- LISTENING MAIN SECTION -->
+    <main class="listening-section">
+
+        <div class="container">
+
+            <!-- EXERCISE INTRODUCTION -->
+            <div class="listening-heading">
+
+                <span class="listening-level">BEGINNER · A1-A2</span>
+
+                <h2>At the Coffee Shop</h2>
+
+                <p>
+                    Listen to a short conversation between a customer
+                    and a waiter. Then answer the comprehension questions.
+                </p>
+
+            </div>
+
+
+            <!-- AUDIO PLAYER -->
+            <section class="audio-card">
+
+                <div class="audio-icon">
+                    <span>♫</span>
+                </div>
+
+                <h3>Listening Exercise</h3>
+
+                <p>
+                    Listen to the conversation carefully.
+                    You can replay it as many times as you need.
+                </p>
+
+                <div class="audio-controls">
+
+                    <button id="play-audio-button" class="audio-button">
+                        Play Audio
+                    </button>
+
+                    <button id="pause-audio-button" class="audio-button secondary">
+                        Pause
+                    </button>
+
+                    <button id="stop-audio-button" class="audio-button secondary">
+                        Stop
+                    </button>
+
+                </div>
+
+                <p id="audio-status" class="audio-status">
+                    Audio ready. Press Play to begin.
+                </p>
+
+            </section>
+
+
+            <!-- QUIZ QUESTIONS -->
+            <section class="listening-questions">
+
+                <div class="listening-quiz-heading">
+
+                    <h2>Comprehension Questions</h2>
+
+                    <p>Choose the correct answer for each question.</p>
+
+                </div>
+
+
+                <!-- QUESTION 1 -->
+                <div class="listening-question" data-question="0">
+
+                    <h3>1. What does the customer order?</h3>
+
+                    <label class="listening-option">
+                        <input type="radio" name="listening-q0" value="0">
+                        A cup of tea
+                    </label>
+
+                    <label class="listening-option">
+                        <input type="radio" name="listening-q0" value="1">
+                        A cup of coffee
+                    </label>
+
+                    <label class="listening-option">
+                        <input type="radio" name="listening-q0" value="2">
+                        A glass of water
+                    </label>
+
+                </div>
+
+
+                <!-- QUESTION 2 -->
+                <div class="listening-question" data-question="1">
+
+                    <h3>2. What does the customer want to eat?</h3>
+
+                    <label class="listening-option">
+                        <input type="radio" name="listening-q1" value="0">
+                        A sandwich
+                    </label>
+
+                    <label class="listening-option">
+                        <input type="radio" name="listening-q1" value="1">
+                        A pizza
+                    </label>
+
+                    <label class="listening-option">
+                        <input type="radio" name="listening-q1" value="2">
+                        A salad
+                    </label>
+
+                </div>
+
+
+                <!-- QUESTION 3 -->
+                <div class="listening-question" data-question="2">
+
+                    <h3>3. How much is the total bill?</h3>
+
+                    <label class="listening-option">
+                        <input type="radio" name="listening-q2" value="0">
+                        Five dollars
+                    </label>
+
+                    <label class="listening-option">
+                        <input type="radio" name="listening-q2" value="1">
+                        Eight dollars
+                    </label>
+
+                    <label class="listening-option">
+                        <input type="radio" name="listening-q2" value="2">
+                        Ten dollars
+                    </label>
+
+                </div>
+
+
+                <!-- SUBMIT ANSWERS -->
+                <button id="submit-listening-button" class="listening-submit">
+                    Check My Answers
+                </button>
+
+
+                <!-- RESULTS -->
+                <div id="listening-results" class="listening-results hidden">
+
+                    <h3>Your Results</h3>
+
+                    <p id="listening-score"></p>
+
+                    <p id="listening-feedback"></p>
+
+                    <button id="retry-listening-button" class="listening-submit">
+                        Try Again
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- TRANSCRIPT -->
+            <section class="transcript-section">
+
+                <button id="transcript-button" class="transcript-toggle">
+                    Show Conversation Transcript
+                </button>
+
+                <div id="transcript-content" class="transcript-content hidden">
+
+                    <h2>Conversation Transcript</h2>
+
+                    <p><strong>Waiter:</strong> Good morning! Welcome to our coffee shop. What would you like?</p>
+
+                    <p><strong>Customer:</strong> Good morning! I would like a cup of coffee, please.</p>
+
+                    <p><strong>Waiter:</strong> Of course. Would you like something to eat?</p>
+
+                    <p><strong>Customer:</strong> Yes, please. Can I have a chicken sandwich?</p>
+
+                    <p><strong>Waiter:</strong> Certainly. Anything else?</p>
+
+                    <p><strong>Customer:</strong> No, thank you. How much is everything?</p>
+
+                    <p><strong>Waiter:</strong> The coffee is three dollars, and the sandwich is five dollars. That will be eight dollars.</p>
+
+                    <p><strong>Customer:</strong> Here you are. Thank you!</p>
+
+                    <p><strong>Waiter:</strong> You're welcome. Have a nice day!</p>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+
+        <div class="container">
+
+            <p>
+                &copy; <span class="current-year"></span> EnglishHub.
+                All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>
